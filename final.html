@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="letter" class="container">
+
+<h1>Happy Birthday, Pineapple 🍍💖</h1>
+
+<p>
+To my forever best friend...
+
+Thank you for every laugh, every secret, every adventure, and every moment we've shared.
+
+Life has given me many gifts, but meeting you will always be one of the greatest.
+
+No matter where life takes us, you'll always have a place in my heart.
+
+I hope this year brings you endless happiness, success, peace, and every blessing your heart desires.
+
+Never stop being the amazing, kind, funny and beautiful person you are.
+
+Happy Birthday, Pineapple.
+
+I love you endlessly. ❤️
+</p>
+
+<button onclick="showSurprise()">
+Open My Last Surprise 💖
+</button>
+
+</div>
+
+<div id="surprise" class="final-screen">
+
+<h1>🎉 Happy Birthday! 🎂</h1>
+
+<p>
+I hope your day is filled with laughter, love, and everything you've been wishing for 💖
+</p>
+
+<p class="small-text">
+You deserve the world ✨
+</p>
+
+<h3>One Last Surprise... 💖</h3>
+
+<p>Click the video below. 😊</p>
+
+<video id="birthdayVideo" controls class="birthday-video">
+    <source src="videos/birthday-message.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+<div id="ending" class="ending-screen">
+
+    <h1>🎉 Happy Birthday Once Again! 🎂</h1>
+
+    <p>
+        Thank you for being the incredible person you are.
+    </p>
+
+    <p>
+        I hope every dream you have finds its way to you,
+        every smile you share comes back to you,
+        and every new year brings you even more happiness.
+    </p>
+
+    <h2>
+        No matter where life takes us,
+        you'll always be my Pineapple. 🍍❤️
+    </h2>
+
+    <h3>With love,<br>Your Bestie 🤍</h3>
+
+</div>
+
+</div>
+
+<script>
+function showSurprise(){
+
+document.getElementById("letter").style.display="none";
+
+document.getElementById("surprise").style.display="block";
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+}
+</script>
+
+</body>
+</html>
